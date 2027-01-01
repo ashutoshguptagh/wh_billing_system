@@ -2,6 +2,14 @@
 
 Full-stack Billing, POS, Inventory, Customer, and WhatsApp Invoicing platform built with **React + TypeScript + Vite + Tailwind CSS**, **FastAPI + SQLAlchemy + PostgreSQL (Supabase)**, and **whatsapp-web.js**.
 
+Screenshots:
+<img width="917" height="637" alt="image" src="https://github.com/user-attachments/assets/995179c6-c7a2-43de-a86f-6cd6a5fe5ec3" />
+<img width="898" height="698" alt="image" src="https://github.com/user-attachments/assets/ac041f10-829e-4fbf-9c2d-33dc7e59b795" />
+<img width="902" height="467" alt="image" src="https://github.com/user-attachments/assets/5e14d515-a78f-4b2d-9f33-ed82683fbd67" />
+<img width="902" height="437" alt="image" src="https://github.com/user-attachments/assets/0a903bb8-a5f8-49b9-a898-b78f27830a3a" />
+<img width="901" height="490" alt="image" src="https://github.com/user-attachments/assets/5954f985-21c3-4636-9816-98963efcd9a8" />
+<img width="903" height="500" alt="image" src="https://github.com/user-attachments/assets/5d4821a8-7bc9-46f2-a094-a8d078b233d1" />
+
 ## Features
 
 - **Overview Dashboard**: Live revenue, payment success rate, average bill, pending/void rate, monthly revenue bar chart, payment method donut chart, customer locations, and stock health monitor.
