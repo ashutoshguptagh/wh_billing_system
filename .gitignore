@@ -1,0 +1,53 @@
+<<<<<<< HEAD
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+
+# WhatsApp Service Local Session Data
+whatsapp-service/.wwebjs_auth/
+whatsapp-service/.wwebjs_cache/
+whatsapp-service/.env
+
+# Generated PDFs & Logs
+*.pdf
+*.log
+__pycache__/
+*.pyc
+.pytest_cache/
+=======
+# Environment variables
+.env
+.env.*
+
+# Virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE
+.vscode/
+.idea/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS
+.DS_Store
+Thumbs.db
+>>>>>>> 689efc07eb7cfea9bb3c8ca14a7e03da63ef5fe6
